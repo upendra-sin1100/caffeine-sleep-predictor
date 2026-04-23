@@ -11,6 +11,7 @@
 **A full-stack ML web app that predicts your sleep quality before your next cup of coffee.**
 
 🌍 **Live API:** [https://caffeine-sleep-predictor.onrender.com/docs](https://caffeine-sleep-predictor.onrender.com/docs)
+**🌍 Live Demo:** [Click here to view the app!](https://superb-yeot-c71af7.netlify.app)
 
 [Features](#-features) · [Tech Stack](#️-tech-stack) · [ML Model](#-the-ml-model) · [Setup](#-local-setup)
 
