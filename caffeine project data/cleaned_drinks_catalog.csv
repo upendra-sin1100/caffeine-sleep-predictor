@@ -1,0 +1,611 @@
+drink_name,volume_ml,calories,caffeine_mg,drink_type
+costa coffee,256.99371499999995,0,277,Coffee
+coffee friend brewed coffee,250.19181000000003,0,145,Coffee
+hell energy coffee,250.19181000000003,150,100,Coffee
+killer coffee (au),250.19181000000003,0,430,Coffee
+nescafe gold,250.19181000000003,0,66,Coffee
+espresso monster,248.4174,170,160,Coffee
+dunkin donuts shot in the dark,239.54535,80,134,Coffee
+illy issimo cafe,201.0998,45,155,Coffee
+starbucks doubleshot espresso,192.22775,140,120,Coffee
+truestart performance coffee,150.82485,0,95,Coffee
+bizzy cold brew,78.96124499999999,0,125,Coffee
+zola coconut water espresso,517.53625,0,125,Coffee
+barista bros iced coffee,500.087885,204,140,Coffee
+dare iced coffee,500.087885,429,160,Coffee
+v iced coffee,500.087885,345,155,Coffee
+bottled iced coffee dunkin donuts,405.15695,260,171,Coffee
+starbucks bottled frappuccino,405.15695,300,110,Coffee
+stok cold brew,405.15695,0,145,Coffee
+wide awake iced coffee drinks,405.15695,290,30,Coffee
+caribou canned cold brew,340.09525,10,177,Coffee
+mcdonalds iced coffee,340.09525,180,133,Coffee
+premier protein cafe latte,340.09525,160,120,Coffee
+stumptown cold brew coffee,310.52175,3,279,Coffee
+espresso shot,44.36025,0,77,Coffee
+peet's coffee espresso,44.36025,0,70,Coffee
+peet's decaf espresso,44.36025,0,10,Coffee
+gourmesso coffee pods,39.924225,0,65,Coffee
+nespresso coffee capsules,39.924225,0,60,Coffee
+stok coffee shots,12.716605,10,40,Coffee
+starbucks bottled iced coffee,1419.528,240,640,Coffee
+baskin robbins cappuccino blast,709.764,470,234,Coffee
+dunkin' cold brew,709.764,5,260,Coffee
+dunkin' donuts iced coffee,709.764,20,297,Coffee
+dunkin' donuts iced latte,709.764,100,166,Coffee
+dutch bros coffee (classic),591.47,10,187,Coffee
+tim hortons large brewed coffee,591.47,5,270,Coffee
+7 eleven brewed coffee,473.176,5,280,Coffee
+arby's jamocha shake,473.176,830,12,Coffee
+biggby brewed coffee,473.176,0,200,Coffee
+biggby creamy lattes,473.176,387,100,Coffee
+biggby iced coffee,473.176,0,155,Coffee
+caribou brewed coffee,473.176,5,305,Coffee
+coffee bean & tea leaf coffee,473.176,5,333,Coffee
+einstein bros coffee,473.176,0,206,Coffee
+latte,473.176,160,154,Coffee
+mcdonalds (mccafe) latte,473.176,190,142,Coffee
+mcdonalds (mccafe) mocha,473.176,380,167,Coffee
+mcdonalds coffee,473.176,0,145,Coffee
+panera bread coffee,473.176,15,189,Coffee
+peet's brewed coffee,473.176,5,267,Coffee
+peet's caffe americano,473.176,10,140,Coffee
+peet's caffe latte,473.176,190,140,Coffee
+peet's caffe mocha,473.176,390,165,Coffee
+peet's cappuccino,473.176,140,140,Coffee
+peet's iced coffee,473.176,0,150,Coffee
+peet's iced latte,473.176,120,140,Coffee
+peet's iced mocha,473.176,310,165,Coffee
+starbucks caramel macchiato,473.176,250,150,Coffee
+starbucks cold brew coffee,473.176,5,205,Coffee
+starbucks decaf coffee,473.176,0,25,Coffee
+starbucks grande caffe americano,473.176,15,225,Coffee
+starbucks grande caffe latte,473.176,190,150,Coffee
+starbucks grande caffe mocha,473.176,370,175,Coffee
+starbucks grande cappuccino,473.176,140,150,Coffee
+starbucks grande coffee,473.176,5,310,Coffee
+starbucks iced americano,473.176,15,225,Coffee
+starbucks nitro cold brew coffee,473.176,5,280,Coffee
+starbucks pink drink,473.176,140,45,Coffee
+starbucks pumpkin cream cold brew,473.176,250,185,Coffee
+starbucks refreshers,473.176,70,45,Coffee
+wawa coffee,473.176,4,290,Coffee
+private selection canned espresso,443.6025,230,145,Coffee
+starbucks doubleshot energy,443.6025,220,135,Coffee
+wide awak energy coffee,443.6025,190,180,Coffee
+chick-fil-a frosted coffee,414.029,240,130,Coffee
+chick-fil-a iced coffee,414.029,190,80,Coffee
+dunkin' donuts brewed coffee,414.029,5,210,Coffee
+dunkin' donuts dunkaccino,414.029,350,83,Coffee
+dunkin' donuts extra charged coffee,414.029,10,252,Coffee
+dunkin' donuts latte,414.029,100,166,Coffee
+americano coffee,354.882,5,154,Coffee
+big train java chip ice coffee,354.882,410,49,Coffee
+biohazard coffee,354.882,3,928,Coffee
+black ink coffee,354.882,0,144,Coffee
+black insomnia coffee,354.882,0,1105,Coffee
+black label brewed coffee,354.882,0,1555,Coffee
+cafe bustelo,354.882,0,150,Coffee
+caffe mocha,354.882,239,152,Coffee
+caffe nero coffee,354.882,5,160,Coffee
+cannonball coffee maximum charge (uk),354.882,0,1101,Coffee
+cappuccino,354.882,97,154,Coffee
+death wish coffee,354.882,0,728,Coffee
+devils brew extreme caffeine coffee,354.882,0,1325,Coffee
+flat white,354.882,170,130,Coffee
+gymbrew coffee,354.882,4,333,Coffee
+high voltage coffee (au),354.882,0,1150,Coffee
+international delight iced coffee,354.882,180,88,Coffee
+seattle's best brewed coffee,354.882,10,260,Coffee
+starbucks iced espresso classics,354.882,190,125,Coffee
+stipe miocic extra strength coffee,354.882,0,500,Coffee
+sudden instant coffee,354.882,0,95,Coffee
+taft coffee (eu),354.882,0,1182,Coffee
+very strong coffee,354.882,0,1350,Coffee
+chameleon cold brew with milk,325.3085,100,100,Coffee
+muscle milk coffee house,325.3085,130,120,Coffee
+slimfast shake - cappuccino,325.3085,180,100,Coffee
+starbucks bottled cold brew,325.3085,50,180,Coffee
+starbucks canned nitro cold brew,325.3085,0,235,Coffee
+starbucks cold & crafted,325.3085,50,135,Coffee
+stumptown nitro cold brew,325.3085,3,330,Coffee
+sunup pure green coffee,325.3085,5,200,Coffee
+wide awake coffee cold brew,325.3085,5,120,Coffee
+chameleon cold brew rtd,295.735,10,230,Coffee
+chick-fil-a brewed coffee,295.735,0,136,Coffee
+coolbrew coffee,295.735,0,60,Coffee
+tim hortons small french vanilla coffee,295.735,0,60,Coffee
+la colombe cold brew,266.1615,5,180,Coffee
+la colombe draft latte,266.1615,90,120,Coffee
+alpine start instant coffee,236.588,0,120,Coffee
+bulletproof coffee,236.588,0,145,Coffee
+califia farms cold brew coffee,236.588,10,180,Coffee
+cbd coffee,236.588,0,100,Coffee
+chameleon cold brew coffee,236.588,15,200,Coffee
+coffee,236.588,0,163,Coffee
+"coffee (decaf, instant)",236.588,6,2,Coffee
+coffee (instant),236.588,0,57,Coffee
+coffee leaf tea,236.588,0,20,Coffee
+crio bru brewed cacao,236.588,20,10,Coffee
+death wish canned cold brew,236.588,15,300,Coffee
+death wish latte,236.588,170,300,Coffee
+decaf coffee,236.588,2,6,Coffee
+driftaway coffee,236.588,0,160,Coffee
+eight o'clock coffee,236.588,0,112,Coffee
+folgers coffee,236.588,0,112,Coffee
+gold peak coffee,236.588,5,126,Coffee
+gothrider gasoline coffee,236.588,0,200,Coffee
+high brew coffee,236.588,50,140,Coffee
+indulgio cappuccino,236.588,79,20,Coffee
+k cup decaf,236.588,0,4,Coffee
+k-cup coffee,236.588,0,100,Coffee
+maxwell house coffee,236.588,0,112,Coffee
+maxwell house max boost coffee,236.588,0,196,Coffee
+nescafe dolce gusto,236.588,0,106,Coffee
+nescafe ice java,236.588,50,100,Coffee
+nescafe ricoffy,236.588,10,6,Coffee
+nestle milo,236.588,80,4,Coffee
+noocaf smart coffee,236.588,0,160,Coffee
+ocean spray brew,236.588,30,40,Coffee
+purity coffee,236.588,0,163,Coffee
+revv coffee pods,236.588,0,127,Coffee
+robusta coffee,236.588,0,265,Coffee
+starbucks 2x coffee pods,236.588,0,260,Coffee
+starbucks cordusio mocha,236.588,130,155,Coffee
+starbucks verismo coffee pods,236.588,0,60,Coffee
+starbucks via ready brew,236.588,0,135,Coffee
+steep 18 cold brew,236.588,0,90,Coffee
+taster's choice instant coffee,236.588,0,98,Coffee
+voila instant coffee,236.588,0,100,Coffee
+waka decaf instant coffee,236.588,0,4,Coffee
+waka indian instant coffee,236.588,0,70,Coffee
+waka instant coffee,236.588,0,70,Coffee
+whipped (dalgona) coffee,236.588,48,105,Coffee
+mushroom coffee,207.0145,5,40,Coffee
+cafe con leche,177.441,56,154,Coffee
+choffy (roasted cacao),177.441,0,23,Coffee
+cogo caffeinated hot chocolate,177.441,110,98,Coffee
+dripdash kyoto coffee,177.441,0,225,Coffee
+long black,177.441,2,154,Coffee
+nescafe 3 in 1 instant coffee,177.441,74,50,Coffee
+gloria jean's coffee,59.975058,0,67,Coffee
+biggby espresso,59.147,0,100,Coffee
+greek coffee (metrios),59.147,25,50,Coffee
+turkish coffee,59.147,20,50,Coffee
+28 black energy drink,250.19181000000003,125,80,Energy Drinks
+4 purpose energy drink,250.19181000000003,70,70,Energy Drinks
+beebad energy drink,250.19181000000003,110,80,Energy Drinks
+black bruin energy drink,250.19181000000003,122,38,Energy Drinks
+blu frog energy drink,250.19181000000003,90,80,Energy Drinks
+blue bolt (uk),250.19181000000003,112,80,Energy Drinks
+blue charge (uk),250.19181000000003,49,80,Energy Drinks
+blue spark (uk),250.19181000000003,56,75,Energy Drinks
+bomb energy drink,250.19181000000003,0,80,Energy Drinks
+boost energy (uk),250.19181000000003,58,80,Energy Drinks
+euro shopper energy drink (eu),250.19181000000003,115,80,Energy Drinks
+hell energy drink (eu),250.19181000000003,115,80,Energy Drinks
+hype energy drink (eu),250.19181000000003,108,80,Energy Drinks
+m-150 energy drink,250.19181000000003,155,80,Energy Drinks
+pure cofain 699 (eu),250.19181000000003,148,175,Energy Drinks
+red bull,250.19181000000003,117,80,Energy Drinks
+red bull editions,250.19181000000003,113,80,Energy Drinks
+red bull sugarfree,250.19181000000003,10,80,Energy Drinks
+red bull zero,250.19181000000003,0,80,Energy Drinks
+scheckters energy drink,250.19181000000003,78,80,Energy Drinks
+slammers energy drink (eu),250.19181000000003,122,80,Energy Drinks
+source 1899 (uk),250.19181000000003,58,80,Energy Drinks
+taurus energy drink,250.19181000000003,180,50,Energy Drinks
+tenzing natural energy,250.19181000000003,50,80,Energy Drinks
+tiger energy drink,250.19181000000003,0,80,Energy Drinks
+tweaker energy drink,250.19181000000003,110,80,Energy Drinks
+virtue clean energy beverage,250.19181000000003,8,80,Energy Drinks
+wildcat energy drink (uk),250.19181000000003,115,80,Energy Drinks
+x ray energy drink,250.19181000000003,125,79,Energy Drinks
+ok energy drink,249.896075,113,80,Energy Drinks
+power horse energy drink (eu),249.896075,125,80,Energy Drinks
+v energy drink,249.896075,116,78,Energy Drinks
+xl energy drink (eu),249.896075,118,80,Energy Drinks
+crave energy drink (uk),249.304605,10,80,Energy Drinks
+bomba (eu),248.4174,123,80,Energy Drinks
+cintron energy drink,248.4174,60,85,Energy Drinks
+dutch bros blue rebel energy drink,248.4174,116,80,Energy Drinks
+xs energy drink,248.4174,10,80,Energy Drinks
+wild tiger energy drink,247.23446,125,75,Energy Drinks
+liquid ice energy drink,245.46005,120,80,Energy Drinks
+rush! energy drink,245.46005,120,80,Energy Drinks
+monster hydro,751.1668999999999,150,188,Energy Drinks
+monster import,550.0671,190,179,Energy Drinks
+moose juice energy drink,500.97509,0,200,Energy Drinks
+club mate (eu),500.087885,160,100,Energy Drinks
+demon energy drink,500.087885,253,160,Energy Drinks
+levlup gaming booster,500.087885,8,250,Energy Drinks
+monster ripper energy juice (uk),500.087885,185,160,Energy Drinks
+monster the doctor vr46 (uk),500.087885,219,160,Energy Drinks
+mother energy drink,500.087885,228,160,Energy Drinks
+protein2o + energy,500.087885,70,125,Energy Drinks
+strike force energy drink mix,500.087885,0,160,Energy Drinks
+4c energy drink mix,499.79215,15,170,Energy Drinks
+arizona arnold palmer half and half,499.79215,180,15,Energy Drinks
+gatorade bolt 24 energize,499.79215,40,75,Energy Drinks
+live+ energy drink,499.79215,227,150,Energy Drinks
+pure kick energy drink mix,499.79215,10,80,Energy Drinks
+monster dragon tea,458.38925,40,155,Energy Drinks
+monster rehab,458.38925,25,170,Energy Drinks
+neuro sonic,428.81575,35,100,Energy Drinks
+lucozade,380.019475,133,46,Energy Drinks
+fakeer energy drink (eu),370.26022,148,118,Energy Drinks
+arizona energy drink rx,340.09525,130,127,Energy Drinks
+bai boost,339.208045,10,110,Energy Drinks
+nocco energy drink (eu),330.335995,0,180,Energy Drinks
+carabao energy drink (uk),330.04026,63,106,Energy Drinks
+irn bru (uk),330.04026,65,30,Energy Drinks
+soylent stacked,330.04026,180,100,Energy Drinks
+red eye energy drink,328.26585,149,106,Energy Drinks
+mega monster energy drink,709.764,320,240,Energy Drinks
+amino force energy drink,650.617,0,200,Energy Drinks
+bodyarmour edge,591.47,180,100,Energy Drinks
+sobe energy citrus,591.47,250,81,Energy Drinks
+abb turbo tea zero,532.323,0,120,Energy Drinks
+bai antioxidant infusion,532.323,10,55,Energy Drinks
+viso energy drink,502.7495,140,300,Energy Drinks
+3d energy drink,473.176,15,200,Energy Drinks
+adrenaline shoc,473.176,10,300,Energy Drinks
+alsa energy drink mix,473.176,30,100,Energy Drinks
+bang energy,473.176,0,300,Energy Drinks
+bang keto coffee,473.176,130,300,Energy Drinks
+bang natural,473.176,0,250,Energy Drinks
+bang sweet tea,473.176,0,300,Energy Drinks
+beaver buzz energy drink,473.176,240,178,Energy Drinks
+berzerk energy drink mix,473.176,5,200,Energy Drinks
+c4 energy drink,473.176,0,200,Energy Drinks
+c4 smart energy drink,473.176,0,200,Energy Drinks
+c4 ultimate energy drink,473.176,0,300,Energy Drinks
+celsius heat energy drink,473.176,15,300,Energy Drinks
+crunk energy drink,473.176,200,192,Energy Drinks
+crystal light energy mix,473.176,10,60,Energy Drinks
+electric monkey wild energy drink,473.176,220,160,Energy Drinks
+full throttle energy drink,473.176,220,160,Energy Drinks
+gfuel cans,473.176,0,300,Energy Drinks
+gfuel energy drink mix,473.176,15,140,Energy Drinks
+go fast energy drink,473.176,200,160,Energy Drinks
+go fast high octane energy drink,473.176,0,300,Energy Drinks
+great value energy drink mix,473.176,10,120,Energy Drinks
+gridlock energy drink,473.176,200,140,Energy Drinks
+hi ball energy drink,473.176,0,160,Energy Drinks
+joker mad energy,473.176,260,160,Energy Drinks
+liquid help energy drink,473.176,0,300,Energy Drinks
+loud energy drink,473.176,10,320,Energy Drinks
+monster assault,473.176,210,160,Energy Drinks
+monster energy,473.176,210,160,Energy Drinks
+monster juice,473.176,160,160,Energy Drinks
+monster lo-carb,473.176,30,140,Energy Drinks
+monster mango loco,473.176,240,152,Energy Drinks
+monster mule,473.176,210,160,Energy Drinks
+monster pipeline punch,473.176,190,160,Energy Drinks
+monster ultra,473.176,10,150,Energy Drinks
+monster zero sugar,473.176,10,140,Energy Drinks
+mountain dew amp,473.176,220,142,Energy Drinks
+mountain dew game fuel,473.176,90,90,Energy Drinks
+mountain dew rise,473.176,25,180,Energy Drinks
+nos energy drink,473.176,200,160,Energy Drinks
+nuun sport,473.176,15,40,Energy Drinks
+propel zero powder,473.176,0,0,Energy Drinks
+pure boost energy drink mix,473.176,25,100,Energy Drinks
+quake energy berry blast slurpee,473.176,5,92,Energy Drinks
+quake energy drink,473.176,0,250,Energy Drinks
+raze energy drink,473.176,0,300,Energy Drinks
+reign total body fuel,473.176,0,300,Energy Drinks
+rip it energy drink,473.176,260,160,Energy Drinks
+rockstar boom,473.176,280,160,Energy Drinks
+rockstar energy drink (original),473.176,250,160,Energy Drinks
+rockstar halo infinite,473.176,250,240,Energy Drinks
+rockstar juiced,473.176,30,170,Energy Drinks
+rockstar punched,473.176,260,240,Energy Drinks
+rockstar pure zero,473.176,20,240,Energy Drinks
+rockstar recovery,473.176,25,160,Energy Drinks
+rockstar sugar free,473.176,25,160,Energy Drinks
+rockstar thermo,473.176,0,300,Energy Drinks
+rockstar xdurance,473.176,10,300,Energy Drinks
+rockstar zero carb,473.176,25,240,Energy Drinks
+rogue energy drink mix,473.176,5,175,Energy Drinks
+rowdy energy drink,473.176,5,160,Energy Drinks
+sneak energy drink mix,473.176,12,150,Energy Drinks
+solimo energy drink,473.176,10,152,Energy Drinks
+speed energy fuel,473.176,240,186,Energy Drinks
+spider energy drink,473.176,120,240,Energy Drinks
+spike hardcore energy,473.176,0,350,Energy Drinks
+triton energy drink,473.176,15,200,Energy Drinks
+true lemon energy mix,473.176,0,120,Energy Drinks
+ugly energy water,473.176,0,160,Energy Drinks
+venom death adder,473.176,160,160,Energy Drinks
+wired x 3000 energy drink,473.176,220,185,Energy Drinks
+wired x berry rush,473.176,220,95,Energy Drinks
+wired x344 energy drink,473.176,220,344,Energy Drinks
+xyience energy drink,473.176,15,160,Energy Drinks
+zipfizz energy drink mix,473.176,20,100,Energy Drinks
+zoa energy drink,473.176,100,160,Energy Drinks
+java monster,443.6025,220,200,Energy Drinks
+java monster 300,443.6025,200,300,Energy Drinks
+muscle monster,443.6025,180,157,Energy Drinks
+rockstar organic energy drink,443.6025,180,160,Energy Drinks
+starbucks triple shot energy,443.6025,210,225,Energy Drinks
+alani nu energy drink,354.882,10,200,Energy Drinks
+all in energy drink,354.882,25,75,Energy Drinks
+axio energy drink mix,354.882,0,100,Energy Drinks
+bing energy drink,354.882,40,120,Energy Drinks
+breinfuel,354.882,110,360,Energy Drinks
+burn energy drink,354.882,163,112,Energy Drinks
+c4 on the go,354.882,0,200,Energy Drinks
+celsius energy drink,354.882,10,200,Energy Drinks
+celsius stevia,354.882,15,200,Energy Drinks
+coca-cola cherry vanilla,354.882,140,34,Energy Drinks
+coca-cola energy,354.882,140,114,Energy Drinks
+cocaine energy drink,354.882,90,280,Energy Drinks
+dark dog organic energy,354.882,110,114,Energy Drinks
+duff energy drink,354.882,170,120,Energy Drinks
+eboost super fuel,354.882,20,110,Energy Drinks
+enerbee energy drink,354.882,80,100,Energy Drinks
+go girl energy drink,354.882,25,100,Energy Drinks
+guru energy drink,354.882,115,140,Energy Drinks
+hyde xtreme,354.882,0,400,Energy Drinks
+java kick coffee cola,354.882,130,100,Energy Drinks
+kill cliff energy x recover,354.882,20,25,Energy Drinks
+kill cliff ignite,354.882,25,150,Energy Drinks
+kona gold energy drink,354.882,150,115,Energy Drinks
+marquis energy drink,354.882,0,100,Energy Drinks
+mati energy drink,354.882,90,110,Energy Drinks
+meltdown ketone drink,354.882,18,225,Energy Drinks
+monster maxx,354.882,160,200,Energy Drinks
+nerd focus,354.882,170,128,Energy Drinks
+octane energy drink mix,354.882,25,225,Energy Drinks
+red power elixir,354.882,160,160,Energy Drinks
+red thunder energy drink,354.882,156,120,Energy Drinks
+rootjack caffeinated pirate root beer,354.882,200,120,Energy Drinks
+runa,354.882,0,150,Energy Drinks
+sambazon amazon energy drink,354.882,120,120,Energy Drinks
+spike shooter,354.882,10,300,Energy Drinks
+steaz energy,354.882,140,100,Energy Drinks
+t-virus antidote,354.882,160,100,Energy Drinks
+tru energy wakeup,354.882,10,100,Energy Drinks
+uptime energy drink,354.882,150,142,Energy Drinks
+usana rev3 energy drink,354.882,105,120,Energy Drinks
+xtreme shock energy drink,354.882,20,200,Energy Drinks
+zest sparkling tea,354.882,60,135,Energy Drinks
+zevia energy drink,354.882,0,120,Energy Drinks
+cran energy juice,295.735,40,70,Energy Drinks
+mamma chia energy,295.735,110,90,Energy Drinks
+oikos pro fuel,295.735,130,100,Energy Drinks
+advocare slim,236.588,0,120,Energy Drinks
+arbonne energy fizz stck,236.588,15,55,Energy Drinks
+berocca,236.588,5,90,Energy Drinks
+best choice strawberry energy drink mix,236.588,5,120,Energy Drinks
+eboost energy drink mix,236.588,5,110,Energy Drinks
+eboost workout crusher mix,236.588,40,175,Energy Drinks
+great value energy drink enhancers,236.588,0,50,Energy Drinks
+kin spritz,236.588,25,50,Energy Drinks
+lyft energy mix,236.588,4,125,Energy Drinks
+performelite pre-workout,236.588,0,225,Energy Drinks
+perk energy beverage,236.588,90,100,Energy Drinks
+redline princess,236.588,0,300,Energy Drinks
+redline xtreme energy drink,236.588,0,316,Energy Drinks
+roaring lion energy drink,236.588,100,77,Energy Drinks
+spark energy drink mix,236.588,15,120,Energy Drinks
+v8 +energy drink,236.588,140,80,Energy Drinks
+spike energy double shot,125.98311,0,350,Energy Shots
+zombie blood energy potion,100.5499,25,80,Energy Shots
+proper wild energy shot,73.93375,25,180,Energy Shots
+redline max 300,73.93375,0,300,Energy Shots
+5 hour energy,57.076855,4,200,Energy Shots
+5 hour energy extra strength,57.076855,0,230,Energy Shots
+e6 energy shot,57.076855,0,235,Energy Shots
+eternal energy extra strength,57.076855,0,280,Energy Shots
+eternal energy shot,57.076855,0,230,Energy Shots
+woke up energy shot,57.076855,0,225,Energy Shots
+equip pure energy shot,53.2323,35,100,Energy Shots
+mana energy potion,49.979215,25,75,Energy Shots
+clif shot energy gel,35.4882,100,100,Energy Shots
+screamin energy max hit,18.039835,40,185,Energy Shots
+vital 4u liquid energy,14.78675,34,155,Energy Shots
+kaffn8 liquified caffeine,7.393375,0,75,Energy Shots
+bang shot,88.7205,0,300,Energy Shots
+redline xtreme shot,88.7205,5,300,Energy Shots
+7-eleven energy shot,59.147,0,260,Energy Shots
+advocare slam energy shot,59.147,10,120,Energy Shots
+balance active shot,59.147,80,100,Energy Shots
+balance energy shot,59.147,77,150,Energy Shots
+forto organic coffee shot,59.147,35,225,Energy Shots
+kirkland energy shot,59.147,5,180,Energy Shots
+neu nootropic shot,59.147,0,350,Energy Shots
+nutramint smart serum,59.147,45,200,Energy Shots
+performance caffeine,59.147,0,180,Energy Shots
+phoenix energy shot,59.147,0,280,Energy Shots
+red thunder energy shot,59.147,0,138,Energy Shots
+red thunder extra strength,59.147,0,230,Energy Shots
+reed's ginger energize shot,59.147,24,100,Energy Shots
+rip it energy shot,59.147,0,120,Energy Shots
+stacker extreme energy shot,59.147,0,205,Energy Shots
+tweaker shot,59.147,0,275,Energy Shots
+trubrain extra,29.5735,25,100,Energy Shots
+x-mode energy shot,29.5735,0,150,Energy Shots
+red bull simply cola,250.19181000000003,0,32,Soft Drinks
+afri cola,330.04026,139,83,Soft Drinks
+fritz kola (eu),330.04026,135,83,Soft Drinks
+pepsi max (uk),330.04026,0,43,Soft Drinks
+premium cola (eu),330.04026,132,83,Soft Drinks
+tropicana twister soda,591.47,320,0,Soft Drinks
+bawls,473.176,190,102,Soft Drinks
+mountain dew kickstart,473.176,80,90,Soft Drinks
+sprecher cherry cola,473.176,240,0,Soft Drinks
+7-up,354.882,140,0,Soft Drinks
+a&w cream soda,354.882,170,0,Soft Drinks
+a&w root beer,354.882,170,0,Soft Drinks
+a&w zero sugar cream soda,354.882,0,0,Soft Drinks
+ale 8 1,354.882,120,37,Soft Drinks
+barqs red creme soda,354.882,170,0,Soft Drinks
+barqs root beer,354.882,160,22,Soft Drinks
+big red soda,354.882,150,34,Soft Drinks
+canada dry green tea ginger ale,354.882,140,9,Soft Drinks
+cheerwine,354.882,150,47,Soft Drinks
+coca-cola caffeine free,354.882,140,0,Soft Drinks
+coca-cola cherry,354.882,150,34,Soft Drinks
+coca-cola cherry zero sugar,354.882,0,34,Soft Drinks
+coca-cola classic,354.882,140,34,Soft Drinks
+coca-cola orange vanilla,354.882,140,34,Soft Drinks
+coca-cola vanilla,354.882,150,34,Soft Drinks
+coca-cola vanilla zero sugar,354.882,0,34,Soft Drinks
+coca-cola with coffee,354.882,70,69,Soft Drinks
+coca-cola zero sugar,354.882,0,34,Soft Drinks
+diet barqs root beer,354.882,0,0,Soft Drinks
+diet cheerwine,354.882,0,47,Soft Drinks
+diet coke,354.882,0,46,Soft Drinks
+diet coke with splenda,354.882,0,46,Soft Drinks
+diet dr pepper,354.882,0,41,Soft Drinks
+diet mountain dew,354.882,0,54,Soft Drinks
+diet pepsi,354.882,0,35,Soft Drinks
+diet rc cola,354.882,0,48,Soft Drinks
+diet wild cherry pepsi,354.882,0,38,Soft Drinks
+doc soda,354.882,150,60,Soft Drinks
+double cola,354.882,160,36,Soft Drinks
+dr pepper,354.882,150,42,Soft Drinks
+dr pepper 10,354.882,10,51,Soft Drinks
+dr shasta soda,354.882,0,29,Soft Drinks
+fanta,354.882,160,0,Soft Drinks
+faygo cola,354.882,165,43,Soft Drinks
+faygo moon mist,354.882,150,20,Soft Drinks
+fresca,354.882,0,0,Soft Drinks
+ginger ale,354.882,140,0,Soft Drinks
+green cola,354.882,0,37,Soft Drinks
+ibc root beer,354.882,160,0,Soft Drinks
+inca kola,354.882,140,38,Soft Drinks
+kickapoo soda: joy juice & fruit shine,354.882,190,40,Soft Drinks
+mello yello,354.882,170,51,Soft Drinks
+mountain dew,354.882,170,54,Soft Drinks
+mountain dew baja blast,354.882,170,54,Soft Drinks
+mountain dew code red,354.882,170,54,Soft Drinks
+mountain dew live wire,354.882,180,54,Soft Drinks
+mountain dew major melon,354.882,160,55,Soft Drinks
+mountain dew voltage,354.882,170,55,Soft Drinks
+mountain dew zero sugar,354.882,0,68,Soft Drinks
+moxie soda,354.882,140,24,Soft Drinks
+mug root beer,354.882,160,0,Soft Drinks
+orange crush,354.882,160,0,Soft Drinks
+pc cola,354.882,150,12,Soft Drinks
+pc cola diet,354.882,0,13,Soft Drinks
+pepsi,354.882,150,38,Soft Drinks
+pepsi caffeine free,354.882,150,0,Soft Drinks
+pepsi made with sugar,354.882,150,38,Soft Drinks
+pepsi zero sugar,354.882,0,69,Soft Drinks
+pibb xtra,354.882,140,40,Soft Drinks
+rc (royal crown) cola,354.882,160,43,Soft Drinks
+ritz cola,354.882,144,10,Soft Drinks
+ruby red squirt,354.882,170,39,Soft Drinks
+sarsaparilla,354.882,170,0,Soft Drinks
+shasta cola,354.882,170,43,Soft Drinks
+shasta diet cola,354.882,0,47,Soft Drinks
+shasta mountain rush,354.882,150,54,Soft Drinks
+ski soda,354.882,180,69,Soft Drinks
+slurpee,354.882,90,30,Soft Drinks
+sprite,354.882,140,0,Soft Drinks
+squirt soda,354.882,140,0,Soft Drinks
+starbucks refreshers canned,354.882,90,50,Soft Drinks
+sun drop soda,354.882,170,64,Soft Drinks
+sunkist orange soda,354.882,160,19,Soft Drinks
+vernors ginger ale,354.882,140,0,Soft Drinks
+wave soda,354.882,25,42,Soft Drinks
+wild cherry pepsi,354.882,160,38,Soft Drinks
+zevia cola,354.882,0,45,Soft Drinks
+boost nutritional drink,236.588,240,5,Soft Drinks
+mucho mango energy drink,236.588,100,0,Soft Drinks
+soda stream,236.588,40,31,Soft Drinks
+pg tips black tea,200.50833,0,50,Tea
+sencha green tea shot,189.2704,0,40,Tea
+xingtea iced green tea,694.97725,50,110,Tea
+gold peak tea,547.10975,0,48,Tea
+pure leaf iced tea,547.10975,160,69,Tea
+honest iced tea,499.79215,70,63,Tea
+nestea iced tea,499.79215,160,23,Tea
+oi ocha green tea,499.79215,5,60,Tea
+teas' tea oolong,499.79215,0,70,Tea
+guayaki canned yerba mate,458.38925,120,150,Tea
+inko's white tea energy,458.38925,100,165,Tea
+master brew kombucha,449.5172,60,76,Tea
+mcdonalds sweet tea,946.352,160,100,Tea
+dunkin' donuts iced tea,709.764,230,63,Tea
+fuze iced tea,709.764,160,24,Tea
+peace tea,680.1904999999999,150,23,Tea
+lipton iced tea,591.47,110,25,Tea
+sobe green tea,591.47,200,7,Tea
+arizona iced tea,473.176,190,30,Tea
+biggby iced tea,473.176,0,38,Tea
+chick-fil-a iced tea,473.176,120,62,Tea
+guayaki yerba mate bottled tea,473.176,80,140,Tea
+snapple tea,473.176,150,37,Tea
+southern sweet tea,473.176,128,41,Tea
+taiwanese milk tea,473.176,299,151,Tea
+wendy's iced tea,473.176,5,32,Tea
+xing craft brew,473.176,5,120,Tea
+brew dr kombucha uplift,414.029,80,130,Tea
+brisk iced tea,354.882,70,11,Tea
+koe kombucha,354.882,35,15,Tea
+tejava iced tea,354.882,0,50,Tea
+turkey hill iced tea,354.882,120,64,Tea
+big train spiced chai,236.588,210,65,Tea
+bigelow tea,236.588,0,45,Tea
+brown rice tea,236.588,0,4,Tea
+chai tea,236.588,0,50,Tea
+cold brew tea,236.588,0,70,Tea
+crystal light iced tea,236.588,5,10,Tea
+fast lane black tea,236.588,0,110,Tea
+guayusa tea,236.588,0,41,Tea
+hicaf tea,236.588,0,110,Tea
+k cup tea,236.588,0,41,Tea
+kombucha tea,236.588,30,24,Tea
+lipton natural energy tea,236.588,0,75,Tea
+lipton tea,236.588,0,55,Tea
+matcha tea,236.588,0,64,Tea
+morning thunder tea,236.588,0,45,Tea
+tazo chai,236.588,0,47,Tea
+tea (black),236.588,0,42,Tea
+tea (decaf),236.588,0,4,Tea
+tea (green),236.588,0,18,Tea
+tea (herbal),236.588,0,0,Tea
+tea (iced),236.588,0,47,Tea
+tea (instant),236.588,0,40,Tea
+tea (jasmine),236.588,0,25,Tea
+tea (oolong),236.588,0,37,Tea
+tea (white),236.588,0,28,Tea
+teavana tea,236.588,0,41,Tea
+twig tea (kukicha),236.588,0,25,Tea
+waka instant tea,236.588,0,30,Tea
+yellow tea,236.588,0,63,Tea
+yerba mate tea,236.588,0,40,Tea
+ymateina yerba mate,236.588,0,80,Tea
+zest highly caffeinated tea,236.588,0,150,Tea
+oregon chai tea,177.441,130,45,Tea
+pacific chai,177.441,90,29,Tea
+perrier energize,250.19181000000003,35,99,Water
+3 water,499.79215,0,50,Water
+heroec energy water,499.79215,0,60,Water
+caribou bousted sparkling water,340.09525,0,75,Water
+phocus sparkling water,340.09525,0,75,Water
+poland spring sparkling energy water,340.09525,35,75,Water
+perrier sparkling water,329.744525,0,0,Water
+vitaminwater energy,591.47,100,50,Water
+vitarain zero enhanced water,591.47,0,42,Water
+water joe,591.47,0,70,Water
+polar frost plus energy,502.7495,10,67,Water
+hint caffeine kick water,473.176,0,60,Water
+sparkling ice +caffeine,473.176,5,70,Water
+aha sparkling water,354.882,0,30,Water
+arti sparkling water,354.882,0,120,Water
+bubbl'r sparkling water,354.882,5,69,Water
+bubly bounce sparkling water,354.882,0,35,Water
+bubly sparkling water,354.882,0,0,Water
+guru sparkling energy water,354.882,0,100,Water
+la croix sparkling water,354.882,0,0,Water
+limitless sparkling water,354.882,0,35,Water
+pep talk sparkling water,354.882,0,55,Water
+polar seltzer water,354.882,0,0,Water
+yerbae sparkling water,354.882,0,100,Water
+tonic water,295.735,110,0,Water
+mio energy water enhancer,236.588,0,60,Water
