@@ -10,6 +10,8 @@
 
 **A full-stack ML web app that predicts your sleep quality before your next cup of coffee.**
 
+🌍 **Live API:** [https://caffeine-sleep-predictor.onrender.com/docs](https://caffeine-sleep-predictor.onrender.com/docs)
+
 [Features](#-features) · [Tech Stack](#️-tech-stack) · [ML Model](#-the-ml-model) · [Setup](#-local-setup)
 
 </div>
@@ -182,6 +184,7 @@ Start the API:
 uvicorn main:app --reload
 # API running at http://127.0.0.1:8000
 # Docs at http://127.0.0.1:8000/docs
+# Production API: https://caffeine-sleep-predictor.onrender.com
 ```
 
 ### Step 3: Frontend setup
