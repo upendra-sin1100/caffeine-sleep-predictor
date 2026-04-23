@@ -227,7 +227,3 @@ caffeine-sleep-predictor/
 - [ ] SHAP explainability — show which features drove each prediction
 
 ---
-
-## 📄 License
-
-MIT License — feel free to fork, extend, and build on this.
